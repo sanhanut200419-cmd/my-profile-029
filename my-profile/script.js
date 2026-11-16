@@ -38,6 +38,7 @@ estimateButton.addEventListener('click', () => {
     }
 
     const pageCount = Number(pageInput.trim());
+    
 
     if (pageInput.trim() === '' ||
         !Number.isInteger(pageCount) ||
