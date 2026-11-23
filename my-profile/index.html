@@ -12,11 +12,18 @@
     <header class="site-header">
         <nav class="navigation container" aria-label="เมนูหลัก">
             <a class="brand" href="#home">NACK<span>.</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">เกี่ยวกับฉัน</a></li>
-                <li><a href="#skills">ทักษะ</a></li>
-                <li><a href="#projects">ผลงาน</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about">เกี่ยวกับฉัน</a></li>
+                    <li><a href="#skills">ทักษะ</a></li>
+                    <li><a href="#projects">ผลงาน</a></li>
+                    <li><a href="#contact">ติดต่อ</a></li>
+                </ul>
+                <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="สลับธีม สว่าง/มืด" title="สลับโหมดสว่าง/มืด">
+                    <span class="theme-icon theme-icon-dark" aria-hidden="true">🌙</span>
+                    <span class="theme-icon theme-icon-light" aria-hidden="true">☀️</span>
+                </button>
+            </div>
         </nav>
     </header>
 
@@ -32,7 +39,7 @@
                 <a class="button" href="#projects">ดูผลงานของฉัน <span aria-hidden="true">↓</span></a>
             </div>
             <div class="hero-image-wrap">
-                <img class="profile-photo" src="../images/Screenshot 2026-10-21 180404.jpg" alt="รูปโปรไฟล์ของ Sanhanut Gala">
+                <img class="profile-photo" src="images/Screenshot 2026-10-21 180404.jpg" alt="รูปโปรไฟล์ของ Sanhanut Gala" onerror="this.onerror=null; this.src='../images/Screenshot 2026-10-21 180404.jpg';">
                 <span class="image-caption">SANHANUT GALA · NACK</span>
             </div>
         </section>
@@ -130,6 +137,78 @@
         </div>
     </div>
 </section>
+
+    <!-- ส่วนติดต่อเรา (Contact Form) -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>ติดต่อฉัน</h2>
+            <p class="section-copy">ส่งข้อความ ติชม หรือสอบถามข้อมูลเพิ่มเติมได้ที่แบบฟอร์มด้านล่างนี้</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>ช่องทางการติดต่อ</h3>
+                    <p class="contact-info-desc">ยินดีรับฟังทุกข้อเสนอแนะและโอกาสในการร่วมงานครับ</p>
+                    <ul class="contact-details-list">
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">👤</span>
+                            <div>
+                                <strong>ชื่อ-นามสกุล</strong>
+                                <p>Sanhanut Gala (แน็ค)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">📧</span>
+                            <div>
+                                <strong>อีเมล</strong>
+                                <p>aeo.200419@gmail.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">🎓</span>
+                            <div>
+                                <strong>รหัสประจำตัว</strong>
+                                <p>68219010029</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xqpqgebg" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="contactName">ชื่อของคุณ <span class="required">*</span></label>
+                        <input type="text" id="contactName" name="name" class="form-input" placeholder="เช่น สมชาย ใจดี" required autocomplete="name">
+                        <span class="form-error" id="nameError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">อีเมลของคุณ <span class="required">*</span></label>
+                        <input type="email" id="contactEmail" name="email" class="form-input" placeholder="เช่น name@example.com" required autocomplete="email">
+                        <span class="form-error" id="emailError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">หัวข้อเรื่อง <span class="required">*</span></label>
+                        <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="เช่น สอบถามเกี่ยวกับการพัฒนาเว็บไซต์" required>
+                        <span class="form-error" id="subjectError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">ข้อความ <span class="required">*</span></label>
+                        <textarea id="contactMessage" name="message" class="form-input form-textarea" rows="4" placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
+                        <span class="form-error" id="messageError" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="button button-submit" id="contactSubmit">
+                        <span>ส่งข้อความ</span>
+                        <span aria-hidden="true">📨</span>
+                    </button>
+
+                    <div id="contactStatus" class="form-status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+        </div>
+    </section>
 
     <footer class="site-footer">
         <div class="container footer-content">
