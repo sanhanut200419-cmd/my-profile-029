@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="เว็บไซต์แนะนำตัวและผลงานของ Sanhanut Gala">
+    <title>My Developer Portfolio | Sanhanut Gala</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navigation container" aria-label="เมนูหลัก">
+            <a class="brand" href="#home">NACK<span>.</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about">เกี่ยวกับฉัน</a></li>
+                    <li><a href="#skills">ทักษะ</a></li>
+                    <li><a href="#projects">ผลงาน</a></li>
+                    <li><a href="#contact">ติดต่อ</a></li>
+                    <li><a href="register.html" class="nav-register">สมัครสมาชิก</a></li>
+                </ul>
+                <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="สลับธีม สว่าง/มืด"
+                    title="สลับโหมดสว่าง/มืด">
+                    <span class="theme-icon theme-icon-dark" aria-hidden="true">🌙</span>
+                    <span class="theme-icon theme-icon-light" aria-hidden="true">☀️</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">MY DEVELOPER PORTFOLIO</p>
+                <h1>สวัสดีครับ ผม <span>แน็ค</span></h1>
+                <p class="hero-description">
+                    นักเรียนที่กำลังเรียนรู้การพัฒนาเว็บไซต์ และสนุกกับการเปลี่ยนไอเดียให้เป็นหน้าเว็บที่ใช้งานได้จริง
+                </p>
+                <p class="welcome-message" id="welcomeMessage" aria-live="polite"></p>
+                <a class="button" href="#projects">ดูผลงานของฉัน <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-image-wrap">
+                <img class="profile-photo" src="images/Screenshot 2026-10-21 180404.jpg"
+                    alt="รูปโปรไฟล์ของ Sanhanut Gala"
+                    onerror="this.onerror=null; this.src='../images/Screenshot 2026-10-21 180404.jpg';">
+                <span class="image-caption">SANHANUT GALA · NACK</span>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2>เกี่ยวกับฉัน</h2>
+                    <p class="section-copy">
+                        ผมชื่อ Sanhanut Gala ชื่อเล่น Nack สนใจการสร้างเว็บไซต์และกำลังฝึกฝนพื้นฐาน HTML, CSS และ
+                        JavaScript
+                        เป้าหมายของผมคือพัฒนาเว็บที่ดูดี ใช้งานง่าย และตอบโจทย์ผู้ใช้
+                    </p>
+                    <blockquote>“จับใจความและจับพุง”</blockquote>
+                </div>
+                <aside class="profile-details" aria-label="ข้อมูลส่วนตัว">
+                    <p><span>ชื่อ</span>Sanhanut Gala</p>
+                    <p><span>ชื่อเล่น</span>Nack</p>
+                    <p><span>รหัสประจำตัว</span>68219010029</p>
+                    <button class="button button-outline" id="greetButton" type="button">ทักทายกัน</button>
+                    <p id="greetMessage" class="greet-message" aria-live="polite" hidden></p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section container" id="skills">
+            <p class="eyebrow">WHAT I'M LEARNING</p>
+            <h2>ทักษะของฉัน</h2>
+            <p class="section-copy">ทักษะพื้นฐานที่ใช้ในการสร้างและตกแต่งเว็บไซต์</p>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>HTML</h3>
+                    <p>จัดโครงสร้างเนื้อหาให้เป็นสัดส่วนและมีความหมาย</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>CSS</h3>
+                    <p>ตกแต่งสี ตัวอักษร และจัดวางหน้าเว็บให้ใช้งานง่าย</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>JavaScript</h3>
+                    <p>เพิ่มการโต้ตอบและการทำงานให้กับหน้าเว็บไซต์</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>ผลงานของฉัน</h2>
+                <p class="section-copy">โปรเจกต์ที่ได้ฝึกสร้างและพัฒนาทักษะการทำเว็บไซต์</p>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-top"><span>PROJECT 01</span><span aria-hidden="true">↗</span></div>
+                        <h3>My Developer Profile</h3>
+                        <p>หน้าแนะนำข้อมูลส่วนตัว รูปโปรไฟล์ และคติประจำใจ พร้อมปุ่มทักทาย</p>
+                        <ul class="tag-list" aria-label="เทคโนโลยีที่ใช้">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-top"><span>PROJECT 02</span><span aria-hidden="true">↗</span></div>
+                        <h3>My Developer Portfolio</h3>
+                        <p>เว็บไซต์รวบรวมข้อมูลแนะนำตัว ทักษะ และผลงาน โดยมีเมนูเชื่อมไปยังแต่ละส่วน</p>
+                        <ul class="tag-list" aria-label="เทคโนโลยีที่ใช้">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>Responsive</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ระบบประมาณราคาพัฒนาเว็บไซต์ -->
+    <section class="section container estimator-section" id="estimator">
+        <p class="eyebrow">WEBSITE COST ESTIMATOR</p>
+
+        <h2>ประมาณการค่าบริการพัฒนาเว็บไซต์</h2>
+
+        <p class="section-copy">
+            ค่าพัฒนาเว็บไซต์หน้าละ 500.00 บาท
+        </p>
+
+        <div class="estimator-card">
+            <p class="estimator-price">500 บาท / หน้า</p>
+
+            <button class="button" id="estimateButton" type="button">
+                คำนวณค่าบริการ
+            </button>
+
+            <div id="estimateResult" class="estimate-result" aria-live="polite" hidden>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนติดต่อเรา (Contact Form) -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>ติดต่อฉัน</h2>
+            <p class="section-copy">ส่งข้อความ ติชม หรือสอบถามข้อมูลเพิ่มเติมได้ที่แบบฟอร์มด้านล่างนี้</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>ช่องทางการติดต่อ</h3>
+                    <p class="contact-info-desc">ยินดีรับฟังทุกข้อเสนอแนะและโอกาสในการร่วมงานครับ</p>
+                    <ul class="contact-details-list">
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">👤</span>
+                            <div>
+                                <strong>ชื่อ-นามสกุล</strong>
+                                <p>Sanhanut Gala (แน็ค)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">📧</span>
+                            <div>
+                                <strong>อีเมล</strong>
+                                <p>aeo.200419@gmail.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon" aria-hidden="true">🎓</span>
+                            <div>
+                                <strong>รหัสประจำตัว</strong>
+                                <p>68219010029</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xqpqgebg" method="POST"
+                    novalidate>
+                    <div class="form-group">
+                        <label for="contactName">ชื่อของคุณ <span class="required">*</span></label>
+                        <input type="text" id="contactName" name="name" class="form-input" placeholder="เช่น สมชาย ใจดี"
+                            required autocomplete="name">
+                        <span class="form-error" id="nameError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">อีเมลของคุณ <span class="required">*</span></label>
+                        <input type="email" id="contactEmail" name="email" class="form-input"
+                            placeholder="เช่น name@example.com" required autocomplete="email">
+                        <span class="form-error" id="emailError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">หัวข้อเรื่อง <span class="required">*</span></label>
+                        <input type="text" id="contactSubject" name="subject" class="form-input"
+                            placeholder="เช่น สอบถามเกี่ยวกับการพัฒนาเว็บไซต์" required>
+                        <span class="form-error" id="subjectError" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">ข้อความ <span class="required">*</span></label>
+                        <textarea id="contactMessage" name="message" class="form-input form-textarea" rows="4"
+                            placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
+                        <span class="form-error" id="messageError" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="button button-submit" id="contactSubmit">
+                        <span>ส่งข้อความ</span>
+                        <span aria-hidden="true">📨</span>
+                    </button>
+
+                    <div id="contactStatus" class="form-status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="brand" href="#home">NACK<span>.</span></a>
+            <p>สร้างด้วยความตั้งใจ · Sanhanut Gala</p>
+            <a class="back-to-top" href="#home">กลับขึ้นด้านบน ↑</a>
+        </div>
+    </footer>
+</body>
+
+</html>
