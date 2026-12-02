@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
     <header class="site-header">
         <nav class="navigation container" aria-label="เมนูหลัก">
@@ -18,8 +20,10 @@
                     <li><a href="#skills">ทักษะ</a></li>
                     <li><a href="#projects">ผลงาน</a></li>
                     <li><a href="#contact">ติดต่อ</a></li>
+                    <li><a href="register.html" class="nav-register">สมัครสมาชิก</a></li>
                 </ul>
-                <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="สลับธีม สว่าง/มืด" title="สลับโหมดสว่าง/มืด">
+                <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="สลับธีม สว่าง/มืด"
+                    title="สลับโหมดสว่าง/มืด">
                     <span class="theme-icon theme-icon-dark" aria-hidden="true">🌙</span>
                     <span class="theme-icon theme-icon-light" aria-hidden="true">☀️</span>
                 </button>
@@ -39,7 +43,9 @@
                 <a class="button" href="#projects">ดูผลงานของฉัน <span aria-hidden="true">↓</span></a>
             </div>
             <div class="hero-image-wrap">
-                <img class="profile-photo" src="images/Screenshot 2026-10-21 180404.jpg" alt="รูปโปรไฟล์ของ Sanhanut Gala" onerror="this.onerror=null; this.src='../images/Screenshot 2026-10-21 180404.jpg';">
+                <img class="profile-photo" src="images/Screenshot 2026-10-21 180404.jpg"
+                    alt="รูปโปรไฟล์ของ Sanhanut Gala"
+                    onerror="this.onerror=null; this.src='../images/Screenshot 2026-10-21 180404.jpg';">
                 <span class="image-caption">SANHANUT GALA · NACK</span>
             </div>
         </section>
@@ -50,7 +56,8 @@
                     <p class="eyebrow">A LITTLE ABOUT ME</p>
                     <h2>เกี่ยวกับฉัน</h2>
                     <p class="section-copy">
-                        ผมชื่อ Sanhanut Gala ชื่อเล่น Nack สนใจการสร้างเว็บไซต์และกำลังฝึกฝนพื้นฐาน HTML, CSS และ JavaScript
+                        ผมชื่อ Sanhanut Gala ชื่อเล่น Nack สนใจการสร้างเว็บไซต์และกำลังฝึกฝนพื้นฐาน HTML, CSS และ
+                        JavaScript
                         เป้าหมายของผมคือพัฒนาเว็บที่ดูดี ใช้งานง่าย และตอบโจทย์ผู้ใช้
                     </p>
                     <blockquote>“จับใจความและจับพุง”</blockquote>
@@ -99,7 +106,9 @@
                         <h3>My Developer Profile</h3>
                         <p>หน้าแนะนำข้อมูลส่วนตัว รูปโปรไฟล์ และคติประจำใจ พร้อมปุ่มทักทาย</p>
                         <ul class="tag-list" aria-label="เทคโนโลยีที่ใช้">
-                            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
                         </ul>
                     </article>
                     <article class="project-card">
@@ -107,7 +116,9 @@
                         <h3>My Developer Portfolio</h3>
                         <p>เว็บไซต์รวบรวมข้อมูลแนะนำตัว ทักษะ และผลงาน โดยมีเมนูเชื่อมไปยังแต่ละส่วน</p>
                         <ul class="tag-list" aria-label="เทคโนโลยีที่ใช้">
-                            <li>HTML</li><li>CSS</li><li>Responsive</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>Responsive</li>
                         </ul>
                     </article>
                 </div>
@@ -115,28 +126,27 @@
         </section>
     </main>
 
-<!-- ระบบประมาณราคาพัฒนาเว็บไซต์ -->
-<section class="section container estimator-section" id="estimator">
-    <p class="eyebrow">WEBSITE COST ESTIMATOR</p>
+    <!-- ระบบประมาณราคาพัฒนาเว็บไซต์ -->
+    <section class="section container estimator-section" id="estimator">
+        <p class="eyebrow">WEBSITE COST ESTIMATOR</p>
 
-    <h2>ประมาณการค่าบริการพัฒนาเว็บไซต์</h2>
+        <h2>ประมาณการค่าบริการพัฒนาเว็บไซต์</h2>
 
-    <p class="section-copy">
-        ค่าพัฒนาเว็บไซต์หน้าละ 500.00 บาท
-    </p>
+        <p class="section-copy">
+            ค่าพัฒนาเว็บไซต์หน้าละ 500.00 บาท
+        </p>
 
-    <div class="estimator-card">
-        <p class="estimator-price">500 บาท / หน้า</p>
+        <div class="estimator-card">
+            <p class="estimator-price">500 บาท / หน้า</p>
 
-        <button class="button" id="estimateButton" type="button">
-            คำนวณค่าบริการ
-        </button>
+            <button class="button" id="estimateButton" type="button">
+                คำนวณค่าบริการ
+            </button>
 
-        <div id="estimateResult" class="estimate-result"
-             aria-live="polite" hidden>
+            <div id="estimateResult" class="estimate-result" aria-live="polite" hidden>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <!-- ส่วนติดต่อเรา (Contact Form) -->
     <section class="section contact-section" id="contact">
@@ -174,28 +184,33 @@
                     </ul>
                 </div>
 
-                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xqpqgebg" method="POST" novalidate>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xqpqgebg" method="POST"
+                    novalidate>
                     <div class="form-group">
                         <label for="contactName">ชื่อของคุณ <span class="required">*</span></label>
-                        <input type="text" id="contactName" name="name" class="form-input" placeholder="เช่น สมชาย ใจดี" required autocomplete="name">
+                        <input type="text" id="contactName" name="name" class="form-input" placeholder="เช่น สมชาย ใจดี"
+                            required autocomplete="name">
                         <span class="form-error" id="nameError" aria-live="polite"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="contactEmail">อีเมลของคุณ <span class="required">*</span></label>
-                        <input type="email" id="contactEmail" name="email" class="form-input" placeholder="เช่น name@example.com" required autocomplete="email">
+                        <input type="email" id="contactEmail" name="email" class="form-input"
+                            placeholder="เช่น name@example.com" required autocomplete="email">
                         <span class="form-error" id="emailError" aria-live="polite"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="contactSubject">หัวข้อเรื่อง <span class="required">*</span></label>
-                        <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="เช่น สอบถามเกี่ยวกับการพัฒนาเว็บไซต์" required>
+                        <input type="text" id="contactSubject" name="subject" class="form-input"
+                            placeholder="เช่น สอบถามเกี่ยวกับการพัฒนาเว็บไซต์" required>
                         <span class="form-error" id="subjectError" aria-live="polite"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="contactMessage">ข้อความ <span class="required">*</span></label>
-                        <textarea id="contactMessage" name="message" class="form-input form-textarea" rows="4" placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
+                        <textarea id="contactMessage" name="message" class="form-input form-textarea" rows="4"
+                            placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
                         <span class="form-error" id="messageError" aria-live="polite"></span>
                     </div>
 
@@ -218,4 +233,5 @@
         </div>
     </footer>
 </body>
+
 </html>

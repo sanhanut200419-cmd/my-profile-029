@@ -299,3 +299,60 @@ if (contactForm) {
         }
     });
 }
+
+
+// ==========================================
+// 6. ระบบแบบฟอร์มสมัครสมาชิก (Register Form)
+// ==========================================
+const registerForm = document.getElementById('registerForm');
+const registerStatus = document.getElementById('registerStatus');
+
+if (registerForm && registerStatus) {
+    registerForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(registerForm);
+        const fullName = (formData.get('fullName') || '').toString().trim();
+        const email = (formData.get('email') || '').toString().trim();
+        const phone = (formData.get('phone') || '').toString().trim();
+        const birthDate = (formData.get('birthDate') || '').toString().trim();
+        const gender = (formData.get('gender') || 'ไม่ระบุ').toString();
+        const hobbies = formData.getAll('hobbies').map(item => item.toString());
+        const education = (formData.get('education') || '').toString();
+
+        registerStatus.replaceChildren();
+
+        const title = document.createElement('strong');
+        title.textContent = `✓ สมัครสมาชิกสำเร็จ! ยินดีต้อนรับคุณ ${fullName}`;
+        registerStatus.appendChild(title);
+
+        const summaryList = document.createElement('ul');
+        summaryList.className = 'register-summary-list';
+
+        const summaryItems = [
+            `อีเมล: ${email}`,
+            `เบอร์โทรศัพท์: ${phone}`,
+            `วันเดือนปีเกิด: ${birthDate}`,
+            `เพศ: ${gender}`,
+            `งานอดิเรก: ${hobbies.length > 0 ? hobbies.join(', ') : 'ไม่ได้ระบุ'}`,
+            `ระดับการศึกษา: ${education}`
+        ];
+
+        summaryItems.forEach((text) => {
+            const li = document.createElement('li');
+            li.textContent = text;
+            summaryList.appendChild(li);
+        });
+
+        registerStatus.appendChild(summaryList);
+        registerStatus.className = 'form-status is-success';
+        registerStatus.hidden = false;
+        registerStatus.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    registerForm.addEventListener('reset', () => {
+        registerStatus.hidden = true;
+        registerStatus.className = 'form-status';
+        registerStatus.replaceChildren();
+    });
+}
